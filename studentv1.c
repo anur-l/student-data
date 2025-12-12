@@ -24,15 +24,15 @@ int main() {
   }
 
   printf("Enter student Data id,average,name:\n");
-  strncpy(school[0].name, "X_linux", SIZE);
+  strncpy(school[0].name, "Nur", SIZE);
   school[0].id = 20;
   school[0].average = 89.0;
 
-  strncpy(school[1].name, "Y_window", SIZE);
+  strncpy(school[1].name, "John", SIZE);
   school[1].id = 21;
   school[1].average = 92.0;
 
-  strncpy(school[2].name, "Z_Macos", SIZE);
+  strncpy(school[2].name, "Mike", SIZE);
   school[2].id = 19;
   school[2].average = 98.0;
   if (write_data("student.bin", school, 3)) {
